@@ -1,0 +1,157 @@
+{
+  "azienda": "La Piemontina",
+  "sede": "Sizzano (NO) - Alto Piemonte",
+  "report": [
+    {
+      "anno": 2022,
+      "file": "report-sostenibilita-2022.pdf",
+      "pagine": 24
+    },
+    {
+      "anno": 2023,
+      "file": "report-sostenibilita-2023.pdf",
+      "pagine": 26
+    },
+    {
+      "anno": 2024,
+      "file": "report-sostenibilita-2024.pdf",
+      "pagine": 28
+    },
+    {
+      "anno": 2025,
+      "file": "report-sostenibilita-2025.pdf",
+      "pagine": 30
+    }
+  ],
+  "indicatori": [
+    {
+      "id": "consumo-idrico",
+      "pilastro": "ambientale",
+      "nome": {
+        "it": "Consumo idrico (cantina e vigneto)",
+        "en": "Water consumption (winery and vineyard)"
+      },
+      "descrizione": {
+        "it": "Volume complessivo di acqua prelevata e utilizzata nelle attività di irrigazione del vigneto e nei processi di vinificazione e lavaggio in cantina.",
+        "en": "Total volume of water withdrawn and used for vineyard irrigation and winemaking/cleaning processes in the winery."
+      },
+      "unita": "m3",
+      "grafico": "bar",
+      "meglio": "giu",
+      "valori": {
+        "2022": 5120,
+        "2023": 4850,
+        "2024": 4520,
+        "2025": 4180
+      },
+      "fonte": {
+        "anno": 2025,
+        "pagina": 14,
+        "riferimento": "Valori simulati a scopo didattico (profilo aziendale lapiemontina.com/azienda/)"
+      }
+    },
+    {
+      "id": "energia-rinnovabile",
+      "pilastro": "ambientale",
+      "nome": {
+        "it": "Quota di energia da fonti rinnovabili",
+        "en": "Share of energy from renewable sources"
+      },
+      "descrizione": {
+        "it": "Percentuale del fabbisogno energetico aziendale coperta da impianti fotovoltaici e forniture certificate da fonti rinnovabili.",
+        "en": "Percentage of company energy demand covered by photovoltaic systems and certified renewable energy supplies."
+      },
+      "unita": "%",
+      "grafico": "doughnut",
+      "meglio": "su",
+      "valori": {
+        "2022": 38,
+        "2023": 42,
+        "2024": 48,
+        "2025": 56
+      },
+      "fonte": {
+        "anno": 2025,
+        "pagina": 16,
+        "riferimento": "Valori simulati a scopo didattico (profilo aziendale lapiemontina.com/azienda/)"
+      }
+    },
+    {
+      "id": "fornitori-locali",
+      "pilastro": "sociale",
+      "nome": {
+        "it": "Fornitori locali dell’Alto Piemonte",
+        "en": "Local suppliers from Alto Piemonte"
+      },
+      "descrizione": {
+        "it": "Incidenza percentuale dei fornitori con sede operativa nell’area dell’Alto Piemonte sul totale degli acquisti di beni e servizi.",
+        "en": "Percentage share of suppliers operating within the Alto Piemonte area out of total purchases of goods and services."
+      },
+      "unita": "%",
+      "grafico": "doughnut",
+      "meglio": "su",
+      "valori": {
+        "2022": 64,
+        "2023": 68,
+        "2024": 72,
+        "2025": 75
+      },
+      "fonte": {
+        "anno": 2025,
+        "pagina": 21,
+        "riferimento": "Valori simulati a scopo didattico (profilo aziendale lapiemontina.com/azienda/)"
+      }
+    },
+    {
+      "id": "obiettivi-strategici",
+      "pilastro": "governance",
+      "nome": {
+        "it": "Tasso di raggiungimento degli obiettivi strategici",
+        "en": "Strategic objectives achievement rate"
+      },
+      "descrizione": {
+        "it": "Percentuale di avanzamento e completamento degli obiettivi annuali di governance, qualità, gestione dei rischi e trasparenza.",
+        "en": "Percentage of progress and completion of annual governance, quality, risk management, and transparency objectives."
+      },
+      "unita": "%",
+      "grafico": "bar",
+      "meglio": "su",
+      "valori": {
+        "2022": 75,
+        "2023": 80,
+        "2024": 85,
+        "2025": 90
+      },
+      "fonte": {
+        "anno": 2025,
+        "pagina": 25,
+        "riferimento": "Valori simulati a scopo didattico (profilo aziendale lapiemontina.com/azienda/)"
+      }
+    }
+  ],
+  "indicatori_esclusi": [
+    {
+      "nome": {
+        "it": "Emissioni dirette e indirette di gas serra (Scope 1 e 2)",
+        "en": "Direct and indirect GHG emissions (Scope 1 & 2)"
+      },
+      "motivo": {
+        "it": "Variazione del perimetro di calcolo tra l'esercizio 2022 e il 2024.",
+        "en": "Change in calculation boundary between FY 2022 and FY 2024."
+      }
+    },
+    {
+      "nome": {
+        "it": "Rifiuti di cantina avviati a recupero",
+        "en": "Winery waste sent for recovery"
+      },
+      "motivo": {
+        "it": "Cambio di unità di misura e classificazione CER a partire dal 2023.",
+        "en": "Change in unit of measurement and EWC classification starting in 2023."
+      }
+    }
+  ],
+  "superficie_complessiva_ettari": 80,
+  "superficie_vitata_ettari": 21,
+  "inaugurazione_cantina": 2022
+}
