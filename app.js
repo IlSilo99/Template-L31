@@ -368,7 +368,7 @@ document.addEventListener('DOMContentLoaded', async () => {
   document.getElementById('filtro-anno').addEventListener('change', renderGrafici);
 
   try {
-    datasetGlobal = await caricaDati('data/esg-data.json');
+    datasetGlobal = await caricaDati('esg-data.json');
     renderTutto();
   } catch (err) {
     console.error(err);
